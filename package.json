@@ -1,0 +1,12 @@
+{
+  "name": "dni-nie-letter-checker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Validate Spanish DNI and NIE identity numbers by checking the control letter. Tiny, offline, no dependencies.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
